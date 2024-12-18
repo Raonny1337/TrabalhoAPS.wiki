@@ -53,12 +53,9 @@ O usuário se cadastra no sistema da biblioteca para poder acessar os serviços 
 --- 
 
 # Caso de Uso: Buscar Livro
-
-## Nome do Caso de Uso
-Buscar Livro
-
 ## Ator Principal
-Usuário (Aluno, Professor ou outro público autorizado)
+- Usuário
+- Sistema
 
 ## Descrição
 Permite ao usuário pesquisar o título de um livro no sistema da biblioteca. O sistema verifica a existência do livro no catálogo e informa sua disponibilidade (se está emprestado ou disponível para retirada).
