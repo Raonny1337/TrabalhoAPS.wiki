@@ -84,6 +84,14 @@
 
 ## Pós-condições
 - O sistema exibe as informações solicitadas ou informa que o livro não foi encontrado.
+
+## Diagrama Sequencial
+
+## Diagrama de classe 
+
+## Organização em pacotes
+
+## Arquitetura da aplicação
  
 # Realizar Empréstimo
 
