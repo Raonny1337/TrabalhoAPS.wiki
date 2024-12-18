@@ -26,63 +26,58 @@
 # Realizar Empréstimo
 
   **Ator Principal:** Usuário (cliente da biblioteca)  
-**Ator Secundário:** Bibliotecário  
-**Objetivo:** Permitir que um usuário realize o empréstimo de um ou mais livros da biblioteca.
+  **Ator Secundário:** Bibliotecário  
+  **Objetivo:** Permitir que um usuário realize o empréstimo de um livro da biblioteca.
 
----
+  ## Fluxo de Eventos Principal
 
-## Fluxo de Eventos Principal
+  1. **O usuário solicita o empréstimo de um livros:**
+     - Fornece seu identificador (número de matrícula ou CPF).
+     - Informa os títulos ou códigos dos livros desejados.
 
-1. **O usuário solicita o empréstimo de um ou mais livros:**
-   - Fornece seu identificador (número de matrícula ou CPF).
-   - Informa os títulos ou códigos dos livros desejados.
+  2. **O sistema verifica se o usuário está apto para realizar empréstimos:**
+     - Verifica possíveis restrições (empréstimos vencidos, multas pendentes, etc.).
 
-2. **O sistema verifica se o usuário está apto para realizar empréstimos:**
-   - Verifica possíveis restrições (empréstimos vencidos, multas pendentes, etc.).
+  3. **O sistema verifica se os livros solicitados estão disponíveis para empréstimo.**
 
-3. **O sistema verifica se os livros solicitados estão disponíveis para empréstimo.**
+  4. **O sistema registra a solicitação de empréstimo:**
+     - Associa o usuário aos livros emprestados.
+     - Define a data de devolução conforme a política da biblioteca.
+     - Define o status para **"Aguardando Confirmação"**.
 
-4. **O sistema registra a solicitação de empréstimo:**
-   - Associa o usuário aos livros emprestados.
-   - Define a data de devolução conforme a política da biblioteca.
-   - Define o status para **"Aguardando Confirmação"**.
+  5. **O bibliotecário confirma o empréstimo.**
 
-5. **O bibliotecário confirma o empréstimo.**
+  6. **O sistema atualiza o status do empréstimo para "Confirmado".**
 
-6. **O sistema atualiza o status do empréstimo para "Confirmado".**
+  7. **O sistema emite um comprovante de empréstimo para o usuário contendo:**
+     - Identificador do usuário.
+     - Dados dos livros emprestados (títulos e códigos).
+     - Data de empréstimo e data de devolução prevista.
 
-7. **O sistema emite um comprovante de empréstimo para o usuário contendo:**
-   - Identificador do usuário.
-   - Dados dos livros emprestados (títulos e códigos).
-   - Data de empréstimo e data de devolução prevista.
 
----
+  ## Fluxo de Eventos Secundário
 
-## Fluxo de Eventos Secundário
+  - **No Passo 2:**  
+    Se o usuário tiver restrições (por exemplo, empréstimos atrasados ou multas pendentes), o sistema informa o problema e cancela a operação.
 
-- **No Passo 2:**  
-  Se o usuário tiver restrições (por exemplo, empréstimos atrasados ou multas pendentes), o sistema informa o problema e cancela a operação.
+  - **No Passo 3:**  
+    Se algum dos livros solicitados não estiver disponível, o sistema informa quais livros estão indisponíveis e retorna ao Passo 1 para que o usuário possa modificar sua solicitação. Um livro será considerado disponível quando a quantidade de empréstimos realizados para esse livro for inferior a quantidade de exemplares. Ex: Foram realizados 2 empréstimos desse mesmo livro e ele possui 3 exemplares, nesse caso o livro estará disponível para mais um empréstimo
 
-- **No Passo 3:**  
-  Se algum dos livros solicitados não estiver disponível, o sistema informa quais livros estão indisponíveis e retorna ao Passo 1 para que o usuário possa modificar sua solicitação.
+  - **No Passo 6:**  
+    Se ocorrer um erro de atualização do status do empréstimo, o sistema informa ao bibliotecário.
 
-- **No Passo 6:**  
-  Se ocorrer um erro de atualização do status do empréstimo, o sistema informa ao bibliotecário.
+  - **A Qualquer Momento:**  
+    O usuário pode cancelar a solicitação de empréstimo antes da confirmação final.
 
-- **A Qualquer Momento:**  
-  O usuário pode cancelar a solicitação de empréstimo antes da confirmação final.
 
----
+  ## Exceções
 
-## Exceções
+  - **Erro de Comunicação com o Sistema:**  
+    Se houver falha no sistema no momento do registro, a operação é abortada e o usuário é informado.
 
-- **Erro de Comunicação com o Sistema:**  
-  Se houver falha no sistema no momento do registro, a operação é abortada e o usuário é informado.
+  - **Livro Reservado:**  
+    Se o livro estiver reservado para outro usuário, ele não poderá ser emprestado.
 
-- **Livro Reservado:**  
-  Se o livro estiver reservado para outro usuário, ele não poderá ser emprestado.
-
----
 
   ## Diagrama Sequencial
 
@@ -91,11 +86,63 @@
   ## Organização em pacotes
 
   ## Arquitetura da aplicação
+
 --- 
 
 # Cadastrar Novo Livro
 
-  Descrição do caso de uso 
+  **Ator Principal:** Bibliotecário  
+  **Objetivo:** Permitir que um bibliotecário registre novos livros no sistema da biblioteca para que estejam disponíveis para empréstimo.
+
+  ## Fluxo de Eventos Principal
+
+  1. **O bibliotecário solicita o cadastro de um novo livro:**
+     - Fornece os dados do livro, como:
+       - **Título**
+       - **Autor(es)**
+       - **Gênero**
+       - **Editora**
+       - **Ano de publicação**
+       - **Código ISBN**
+       - **Número de exemplares disponíveis**
+
+  2. **O sistema valida os dados fornecidos:**
+     - Verifica se todos os campos obrigatórios foram preenchidos corretamente.
+
+  3. **O sistema verifica se o livro já está cadastrado:**
+     - Compara o código ISBN fornecido com os registros existentes.
+
+  4. **O sistema registra o novo livro no banco de dados:**
+     - Associa os detalhes fornecidos ao registro do livro.
+
+  5. **O sistema confirma o cadastro do livro:**
+     - Atualiza o catálogo de livros disponíveis.
+
+  6. **O sistema emite uma confirmação do cadastro, contendo:**
+     - Identificador único do livro.
+     - Título, autor e demais informações fornecidas.
+     - Número de exemplares disponíveis.
+
+  ## Fluxo de Eventos Secundário
+
+  - **No Passo 2:**  
+    Se algum campo obrigatório estiver em branco ou com dados inválidos, o sistema informa o bibliotecário e solicita a correção dos dados.
+
+  - **No Passo 3:**  
+    Se o livro já estiver cadastrado (ISBN duplicado), o sistema informa o bibliotecário e cancela a operação, oferecendo a opção de atualizar os dados existentes.
+
+  - **No Passo 4:**  
+    Se ocorrer um erro ao registrar o livro no banco de dados, o sistema informa o bibliotecário e cancela o cadastro.
+
+  - **A Qualquer Momento:**  
+    O bibliotecário pode cancelar a operação de cadastro antes da confirmação final.
+
+
+  ## Exceções
+
+  - **Erro de Comunicação com o Sistema:**  
+    Se houver falha no sistema no momento do registro, a operação é abortada e o bibliotecário é informado.
+
 
   ## Diagrama Sequencial
 
