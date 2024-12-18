@@ -1,4 +1,6 @@
 # Cadastro de Usuário
+  Descrição do caso de uso 
+
   ## Diagrama Sequencial
 
   ## Diagrama de classe 
@@ -9,6 +11,9 @@
 --- 
 
 # Buscar Livro
+
+  Descrição do caso de uso 
+
   ## Diagrama Sequencial
 
   ## Diagrama de classe 
@@ -19,6 +24,9 @@
 --- 
 
 # Realizar Empréstimo
+
+  Descrição do caso de uso 
+
   ## Diagrama Sequencial
 
   ## Diagrama de classe 
@@ -29,6 +37,9 @@
 --- 
 
 # Cadastrar Novo Livro
+
+  Descrição do caso de uso 
+
   ## Diagrama Sequencial
 
   ## Diagrama de classe 
@@ -39,6 +50,9 @@
 --- 
 
 # Registrar Devolução
+
+  Descrição do caso de uso 
+
   ## Diagrama Sequencial
 
   ## Diagrama de classe 
