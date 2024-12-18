@@ -1,5 +1,3 @@
-Descrição dos casos de uso
-
 # Cadastro de Usuário
   ## Diagrama Sequencial
 --- 
