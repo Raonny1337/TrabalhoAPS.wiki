@@ -1,13 +1,7 @@
 # Cadastro de Usuário
   
-  ## **Atores:**
-- Usuário (Pessoa que deseja se cadastrar no sistema)
-- Sistema da Biblioteca
-
-
-## **Descrição:**
-O usuário se cadastra no sistema da biblioteca para poder acessar os serviços disponíveis, como empréstimo e devolução de livros.
-
+  **Ator Principal:** Usuário (Pessoa que deseja se cadastrar no sistema)
+  **Descrição:** O usuário se cadastra no sistema da biblioteca para poder acessar os serviços disponíveis, como empréstimo e devolução de livros.
 
 ## **Fluxo de Eventos Principal**
 
@@ -53,9 +47,7 @@ O usuário se cadastra no sistema da biblioteca para poder acessar os serviços 
 --- 
 
 # Caso de Uso: Buscar Livro
-## Ator Principal
-- Usuário
-- Sistema
+**Ator Principal:** Usuário
 
 ## Descrição
 Permite ao usuário pesquisar o título de um livro no sistema da biblioteca. O sistema verifica a existência do livro no catálogo e informa sua disponibilidade (se está emprestado ou disponível para retirada).
@@ -67,13 +59,12 @@ Permite ao usuário pesquisar o título de um livro no sistema da biblioteca. O 
 3. O sistema exibe ao usuário uma lista de resultados com os seguintes dados:
    - Título;
    - Autor(es);
-   - Ano de publicação;
-   - Status de disponibilidade (disponível ou emprestado).
-4. Caso o livro esteja disponível, o sistema permite que o usuário visualize mais detalhes sobre ele ou inicie o processo de reserva/retirada.
-5. Caso o livro não esteja disponível, o sistema permite que o usuário:
-   - Cadastre-se em uma fila de espera para o livro;
-   - Receba uma notificação quando o livro estiver disponível.
-6. O sistema registra a consulta do usuário no histórico de buscas.
+   - **Gênero**
+   - **Editora**
+   - **Ano de publicação**
+   - **Número de exemplares disponíveis**
+   - Status de disponibilidade (disponível ou indisponível).
+4. Caso o livro esteja disponível, o sistema permite que o usuário inicie o processo de empréstimo.
 
 ## Fluxos Secundários
 
@@ -92,16 +83,10 @@ Permite ao usuário pesquisar o título de um livro no sistema da biblioteca. O 
 
 ## Pré-condições
 - O usuário deve estar autenticado no sistema para realizar a pesquisa.
-- O catálogo de livros da biblioteca deve estar atualizado.
 
 ## Pós-condições
 - O sistema exibe as informações solicitadas ou informa que o livro não foi encontrado.
-- A consulta é registrada no histórico de buscas do usuário.
 
-## Extensões e Melhorias Futuras
-- Permitir busca por código de barras ou ISBN.
-- Implementar filtros avançados (ex.: idioma, ano de publicação, tipo de mídia).
-- Adicionar sugestões de títulos relacionados à busca realizada.
 
 --- 
 
