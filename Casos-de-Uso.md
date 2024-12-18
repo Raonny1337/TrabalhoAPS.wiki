@@ -127,7 +127,7 @@
   ## Fluxo de Eventos Secundário
 
   - **No Passo 2:**  
-    Se o usuário possuir alguma dessas restrições: se ele possui multas pendentes ou se ele possui um empréstimo ativo, o sistema informa o problema e cancela a operação. 
+    Se o usuário possuir alguma dessas restrições: possui multas pendentes ou possui um empréstimo ativo, o sistema informa que o usuário não está apto e cancela a operação. 
     
 
   - **No Passo 3:**  
