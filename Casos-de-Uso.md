@@ -111,7 +111,7 @@
 
   4. **O sistema registra a solicitação de empréstimo:**
    - Associa o usuário aos livros emprestados.
-   - Define a data de devolução conforme a política da biblioteca.
+   - Define a data de devolução de 7 dias.
    - Define o status para **"Aguardando Confirmação"**.
   
   5. **O bibliotecário confirma o empréstimo.**
