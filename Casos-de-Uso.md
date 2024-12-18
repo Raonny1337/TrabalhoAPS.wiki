@@ -1,5 +1,49 @@
 # Cadastro de Usuário
-  Descrição do caso de uso 
+  
+  ## **Atores:**
+- Usuário (Pessoa que deseja se cadastrar no sistema)
+- Sistema da Biblioteca
+
+---
+
+## **Descrição:**
+O usuário se cadastra no sistema da biblioteca para poder acessar os serviços disponíveis, como empréstimo e devolução de livros.
+
+---
+
+## **Fluxo de Eventos Principal**
+
+  1. O usuário informa os dados necessários para o cadastro:
+     - Nome completo;
+     - CPF;
+     - Data de nascimento;
+     - Endereço completo;
+     - Telefone de contato;
+     - E-mail;
+     - Nome de usuário (login);
+     - Senha.
+
+  2. O sistema valida os dados fornecidos.
+  3. O sistema verifica se o CPF ou o e-mail já estão cadastrados.
+  4. O sistema cria o registro do usuário na base de dados da biblioteca.
+  5. O sistema confirma o cadastro com uma mensagem de sucesso.
+  6. O sistema envia um e-mail de boas-vindas ao usuário, informando os detalhes do cadastro.
+
+  ## **Fluxo de Eventos Secundários**
+
+  - **No passo 2**, se algum dos dados informados for inválido ou estiver em branco, o sistema informa ao usuário sobre o erro e retorna ao passo 1 do fluxo principal.
+  
+  - **No passo 3**, se o CPF ou o e-mail já estiver cadastrado no sistema, o sistema informa que o usuário já existe e solicita que sejam fornecidos dados diferentes.
+
+  - **Em qualquer momento**, o usuário pode cancelar a operação de cadastro.
+
+  ## **Exceções**
+
+  - Se ocorrer algum erro de comunicação com o servidor durante o cadastro, o sistema informa o usuário sobre o problema e permite tentar novamente mais tarde.
+
+  ## **Resultado Esperado**
+
+  - O usuário é cadastrado com sucesso no sistema da biblioteca e está apto a realizar operações como empréstimo e devolução de livros.
 
   ## Diagrama Sequencial
 
