@@ -1,19 +1,20 @@
+
 # Cadastro de Usuário
   
-  **Ator Principal:** Usuário (Pessoa que deseja se cadastrar no sistema)
+  **Ator Principal:** Usuário (Pessoa que deseja se cadastrar no sistema);     
   **Descrição:** O usuário se cadastra no sistema da biblioteca para poder acessar os serviços disponíveis, como empréstimo e devolução de livros.
 
 ## **Fluxo de Eventos Principal**
 
   1. O usuário informa os dados necessários para o cadastro:
-     - Nome completo;
-     - CPF;
-     - Data de nascimento;
-     - Endereço completo;
-     - Telefone de contato;
-     - E-mail;
-     - Nome de usuário (login);
-     - Senha.
+   - Nome completo;
+   - CPF;
+   - Data de nascimento;
+   - Endereço completo;
+   - Telefone de contato;
+   - E-mail;
+   - Nome de usuário (login);
+   - Senha.
 
   2. O sistema valida os dados fornecidos.
   3. O sistema verifica se o CPF ou o e-mail já estão cadastrados.
@@ -23,19 +24,21 @@
 
   ## **Fluxo de Eventos Secundários**
 
-  - **No passo 2**, se algum dos dados informados for inválido ou estiver em branco, o sistema informa ao usuário sobre o erro e retorna ao passo 1 do fluxo principal.
+  - **No passo 2:**       
+    Se algum dos dados informados for inválido ou estiver em branco, o sistema informa ao usuário sobre o erro e retorna ao passo 1 do fluxo principal.
   
-  - **No passo 3**, se o CPF ou o e-mail já estiver cadastrado no sistema, o sistema informa que o usuário já existe e solicita que sejam fornecidos dados diferentes.
+  - **No passo 3:**      
+    Se o CPF ou o e-mail já estiver cadastrado no sistema, o sistema informa que o usuário já existe e solicita que sejam fornecidos dados diferentes.
 
-  - **Em qualquer momento**, o usuário pode cancelar a operação de cadastro.
+  - **Em qualquer momento:**       
+    O usuário pode cancelar a operação de cadastro.
 
   ## **Exceções**
 
   - Se ocorrer algum erro de comunicação com o servidor durante o cadastro, o sistema informa o usuário sobre o problema e permite tentar novamente mais tarde.
 
-  ## **Resultado Esperado**
-
-  - O usuário é cadastrado com sucesso no sistema da biblioteca e está apto a realizar operações como empréstimo e devolução de livros.
+ ## Pós-condições
+  - O usuário é registrado no sistema e poderá realizar login.
 
   ## Diagrama Sequencial
 
@@ -44,52 +47,44 @@
   ## Organização em pacotes
 
   ## Arquitetura da aplicação
---- 
 
 # Caso de Uso: Buscar Livro
-**Ator Principal:** Usuário
-
-## Descrição
-Permite ao usuário pesquisar o título de um livro no sistema da biblioteca. O sistema verifica a existência do livro no catálogo e informa sua disponibilidade (se está emprestado ou disponível para retirada).
+**Ator Principal:** Usuário            
+**Descrição:** Permite ao usuário pesquisar o título de um livro no sistema da biblioteca. O sistema verifica a existência do livro no catálogo e informa sua disponibilidade (se está emprestado ou disponível para retirada).
 
 ## Fluxo de Eventos Principal
 
 1. O usuário informa o título do livro que deseja buscar no sistema.
 2. O sistema verifica o catálogo de livros da biblioteca.
 3. O sistema exibe ao usuário uma lista de resultados com os seguintes dados:
-   - Título;
-   - Autor(es);
-   - **Gênero**
-   - **Editora**
-   - **Ano de publicação**
-   - **Número de exemplares disponíveis**
+ - Título;
+ - Autor(es);
+ - Gênero
+  - Editora
+  - Ano de publicação
+  - Número de exemplares disponíveis
    - Status de disponibilidade (disponível ou indisponível).
-4. Caso o livro esteja disponível, o sistema permite que o usuário inicie o processo de empréstimo.
+4. Caso o livro esteja disponível, o sistema permitirá que o usuário inicie o processo de solicitação de empréstimo.
 
 ## Fluxos Secundários
 
-### Fluxo Secundário 1: Nenhum Livro Encontrado
-- No passo 3 do fluxo principal, se nenhum livro correspondente ao título informado for encontrado:
-  1. O sistema exibe uma mensagem ao usuário indicando que não há livros disponíveis com o título pesquisado.
-  2. Permite que o usuário refine ou faça uma nova pesquisa.
+- **No passo 3**:  
+   Se nenhum livro correspondente ao título informado for encontrado:
+    - O sistema exibe uma mensagem ao usuário indicando que não há livros disponíveis com o título pesquisado.
+    - Permite que o usuário refine ou faça uma nova pesquisa.
 
-### Fluxo Secundário 2: Pesquisa por Palavras-chave
-- O usuário pode, opcionalmente, realizar a busca utilizando palavras-chave (ex.: autor, gênero, parte do título). 
-  1. O sistema exibe os resultados que mais se aproximam dos critérios informados.
-
-### Fluxo Secundário 3: Cancelamento da Operação
 - Em qualquer momento antes da exibição dos resultados, o usuário pode cancelar a operação.
   - O sistema interrompe a busca e retorna à tela principal.
 
-## Pré-condições
+## Exeções 
+-  Se ocorrer algum erro de comunicação com o servidor durante o cadastro, o sistema informa o usuário sobre o problema e permite tentar novamente mais tarde.
+
+## Pré-Condições
 - O usuário deve estar autenticado no sistema para realizar a pesquisa.
 
 ## Pós-condições
 - O sistema exibe as informações solicitadas ou informa que o livro não foi encontrado.
-
-
---- 
-
+ 
 # Realizar Empréstimo
 
   **Ator Principal:** Usuário (cliente da biblioteca)  
@@ -99,42 +94,42 @@ Permite ao usuário pesquisar o título de um livro no sistema da biblioteca. O 
   ## Fluxo de Eventos Principal
 
   1. **O usuário solicita o empréstimo de um livros:**
-     - Fornece seu identificador (número de matrícula ou CPF).
-     - Informa os títulos ou códigos dos livros desejados.
+   - Fornece seu identificador (número de matrícula ou CPF).
+   - Informa os títulos ou códigos dos livros desejados.
 
   2. **O sistema verifica se o usuário está apto para realizar empréstimos:**
-     - Verifica possíveis restrições (empréstimos vencidos, multas pendentes, etc.).
 
   3. **O sistema verifica se os livros solicitados estão disponíveis para empréstimo.**
 
   4. **O sistema registra a solicitação de empréstimo:**
-     - Associa o usuário aos livros emprestados.
-     - Define a data de devolução conforme a política da biblioteca.
-     - Define o status para **"Aguardando Confirmação"**.
-
+   - Associa o usuário aos livros emprestados.
+   - Define a data de devolução conforme a política da biblioteca.
+   - Define o status para **"Aguardando Confirmação"**.
+  
   5. **O bibliotecário confirma o empréstimo.**
 
   6. **O sistema atualiza o status do empréstimo para "Confirmado".**
 
   7. **O sistema emite um comprovante de empréstimo para o usuário contendo:**
-     - Identificador do usuário.
-     - Dados dos livros emprestados (títulos e códigos).
-     - Data de empréstimo e data de devolução prevista.
+   - Identificador do usuário.
+   - Dados dos livros emprestados (títulos e códigos).
+   - Data de empréstimo e data de devolução prevista.
 
 
   ## Fluxo de Eventos Secundário
 
   - **No Passo 2:**  
-    Se o usuário tiver restrições (por exemplo, empréstimos atrasados ou multas pendentes), o sistema informa o problema e cancela a operação.
+    Se o usuário possuir alguma dessas restrições: se ele possui multas pendentes ou se ele possui um empréstimo ativo, o sistema informa o problema e cancela a operação. 
+    
 
   - **No Passo 3:**  
-    Se algum dos livros solicitados não estiver disponível, o sistema informa quais livros estão indisponíveis e retorna ao Passo 1 para que o usuário possa modificar sua solicitação. Um livro será considerado disponível quando a quantidade de empréstimos realizados para esse livro for inferior a quantidade de exemplares. Ex: Foram realizados 2 empréstimos desse mesmo livro e ele possui 3 exemplares, nesse caso o livro estará disponível para mais um empréstimo
+    Se o livro solicitado não estiver disponível, o sistema informa que o livro não está indisponível e retorna ao Passo 1 para que o usuário possa modificar sua solicitação. 
 
-  - **No Passo 6:**  
-    Se ocorrer um erro de atualização do status do empréstimo, o sistema informa ao bibliotecário.
+  - **No Passo 5:**  
+    Se o livro solicitado não estiver disponível ou o usuário não for apto a realizar o empréstimo, o sistema informa que o livro não está disponível ou o usuário não está apto e atualiza a solicitação do empréstimo para "Cancelado".  
 
   - **A Qualquer Momento:**  
-    O usuário pode cancelar a solicitação de empréstimo antes da confirmação final.
+    O usuário pode cancelar a solicitação de empréstimo antes da confirmação final. 
 
 
   ## Exceções
@@ -142,8 +137,14 @@ Permite ao usuário pesquisar o título de um livro no sistema da biblioteca. O 
   - **Erro de Comunicação com o Sistema:**  
     Se houver falha no sistema no momento do registro, a operação é abortada e o usuário é informado.
 
-  - **Livro Reservado:**  
-    Se o livro estiver reservado para outro usuário, ele não poderá ser emprestado.
+  - **Livro Indisponível:**  
+    Se o livro estiver indisponível, ele não poderá ser emprestado. Um livro será considerado disponível quando a quantidade de empréstimos realizados para esse livro for inferior a quantidade de exemplares. Ex: Foram realizados 2 empréstimos desse mesmo livro e ele possui 3 exemplares, nesse caso o livro estará disponível para mais um empréstimo
+
+  ## Pré-Condições
+  - O usuário deve estar autenticado no sistema para realizar o empréstimo.
+
+  ## Pós-condições
+  - O sistema registra a operação de empréstimo.
 
 
   ## Diagrama Sequencial
@@ -174,21 +175,21 @@ Permite ao usuário pesquisar o título de um livro no sistema da biblioteca. O 
        - **Número de exemplares disponíveis**
 
   2. **O sistema valida os dados fornecidos:**
-     - Verifica se todos os campos obrigatórios foram preenchidos corretamente.
+   - Verifica se todos os campos obrigatórios foram preenchidos corretamente.
 
   3. **O sistema verifica se o livro já está cadastrado:**
-     - Compara o código ISBN fornecido com os registros existentes.
+   - Compara o código ISBN fornecido com os registros existentes.
 
   4. **O sistema registra o novo livro no banco de dados:**
-     - Associa os detalhes fornecidos ao registro do livro.
+   - Associa os detalhes fornecidos ao registro do livro.
 
   5. **O sistema confirma o cadastro do livro:**
-     - Atualiza o catálogo de livros disponíveis.
+   - Atualiza o catálogo de livros disponíveis.
 
   6. **O sistema emite uma confirmação do cadastro, contendo:**
-     - Identificador único do livro.
-     - Título, autor e demais informações fornecidas.
-     - Número de exemplares disponíveis.
+   - Identificador único do livro.
+   - Título, autor e demais informações fornecidas.
+   - Número de exemplares disponíveis.
 
   ## Fluxo de Eventos Secundário
 
@@ -210,7 +211,12 @@ Permite ao usuário pesquisar o título de um livro no sistema da biblioteca. O 
   - **Erro de Comunicação com o Sistema:**  
     Se houver falha no sistema no momento do registro, a operação é abortada e o bibliotecário é informado.
 
+  ## Pré-Condições
+  - O bibliotecário deve estar autenticado no sistema para realizar o empréstimo.
 
+  ## Pós-condições
+  - O sistema registra o livro na base de dados.
+ 
   ## Diagrama Sequencial
 
   ## Diagrama de classe 
@@ -222,7 +228,40 @@ Permite ao usuário pesquisar o título de um livro no sistema da biblioteca. O 
 
 # Registrar Devolução
 
-  Descrição do caso de uso 
+## Fluxo de Eventos Principal 
+1. O bibliotecário informa os dados necessários para a devolução do livro: 
+ - Código do livro; 
+ - Identificação do usuário (por exemplo, matrícula ou CPF); 
+ - Data de devolução. 
+ 2. O sistema recupera os dados associado ao empréstimo. 
+ 3. O sistema verifica se o prazo de devolução foi respeitado: 
+   - Se o prazo foi respeitado, continua para o próximo passo.
+   - Caso contrário, cria-se para o usuário uma multa associada ao empréstimo. 
+ 4. O sistema atualiza o status do empréstimo para "Devolvido" e registra a data de devolução.
+ 
+   ## Fluxo de Eventos Secundários 
+  - **No passo 1:** 
+  - Se o empréstimo informado não existir no sistema: 
+     - O sistema exibe uma mensagem de erro informando que o empréstimo não foi encontrado. 
+     - Retorna ao passo 1 do fluxo principal para que o bibliotecário informe os dados corretos. 
+   - **No passo 3:** 
+     Se a devolução ocorrer após o prazo estipulado: 
+     - O sistema calcula a multa com base nos dias de atraso. 
+     - Informa o valor da multa ao bibliotecário e ao usuário. 
+     - O sistema registra a multa no cadastro do usuário. 
+    - **Em qualquer momento:**
+     o bibliotecário pode cancelar a operação. 
+     
+  ## Exceções
+
+  - **Erro de Comunicação com o Sistema:**  
+    Se houver falha no sistema no momento do registro, a operação é abortada e o bibliotecário é informado.
+    
+  ## Pré-Condições
+  - O bibliotecário deve estar autenticado no sistema para efetuar a devolução.
+
+  ## Pós-condições
+  - O sistema registra registra a devolução e se aplicável gera a multa para o usuário.
 
   ## Diagrama Sequencial
 
@@ -231,4 +270,4 @@ Permite ao usuário pesquisar o título de um livro no sistema da biblioteca. O 
   ## Organização em pacotes
 
   ## Arquitetura da aplicação
---- 
+---
