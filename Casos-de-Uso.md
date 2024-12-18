@@ -4,12 +4,10 @@
 - Usuário (Pessoa que deseja se cadastrar no sistema)
 - Sistema da Biblioteca
 
----
 
 ## **Descrição:**
 O usuário se cadastra no sistema da biblioteca para poder acessar os serviços disponíveis, como empréstimo e devolução de livros.
 
----
 
 ## **Fluxo de Eventos Principal**
 
