@@ -52,17 +52,60 @@ O usuário se cadastra no sistema da biblioteca para poder acessar os serviços 
   ## Arquitetura da aplicação
 --- 
 
-# Buscar Livro
+# Caso de Uso: Buscar Livro
 
-  Descrição do caso de uso 
+## Nome do Caso de Uso
+Buscar Livro
 
-  ## Diagrama Sequencial
+## Ator Principal
+Usuário (Aluno, Professor ou outro público autorizado)
 
-  ## Diagrama de classe 
+## Descrição
+Permite ao usuário pesquisar o título de um livro no sistema da biblioteca. O sistema verifica a existência do livro no catálogo e informa sua disponibilidade (se está emprestado ou disponível para retirada).
 
-  ## Organização em pacotes
+## Fluxo de Eventos Principal
 
-  ## Arquitetura da aplicação
+1. O usuário informa o título do livro que deseja buscar no sistema.
+2. O sistema verifica o catálogo de livros da biblioteca.
+3. O sistema exibe ao usuário uma lista de resultados com os seguintes dados:
+   - Título;
+   - Autor(es);
+   - Ano de publicação;
+   - Status de disponibilidade (disponível ou emprestado).
+4. Caso o livro esteja disponível, o sistema permite que o usuário visualize mais detalhes sobre ele ou inicie o processo de reserva/retirada.
+5. Caso o livro não esteja disponível, o sistema permite que o usuário:
+   - Cadastre-se em uma fila de espera para o livro;
+   - Receba uma notificação quando o livro estiver disponível.
+6. O sistema registra a consulta do usuário no histórico de buscas.
+
+## Fluxos Secundários
+
+### Fluxo Secundário 1: Nenhum Livro Encontrado
+- No passo 3 do fluxo principal, se nenhum livro correspondente ao título informado for encontrado:
+  1. O sistema exibe uma mensagem ao usuário indicando que não há livros disponíveis com o título pesquisado.
+  2. Permite que o usuário refine ou faça uma nova pesquisa.
+
+### Fluxo Secundário 2: Pesquisa por Palavras-chave
+- O usuário pode, opcionalmente, realizar a busca utilizando palavras-chave (ex.: autor, gênero, parte do título). 
+  1. O sistema exibe os resultados que mais se aproximam dos critérios informados.
+
+### Fluxo Secundário 3: Cancelamento da Operação
+- Em qualquer momento antes da exibição dos resultados, o usuário pode cancelar a operação.
+  - O sistema interrompe a busca e retorna à tela principal.
+
+## Pré-condições
+- O usuário deve estar autenticado no sistema para realizar a pesquisa.
+- O catálogo de livros da biblioteca deve estar atualizado.
+
+## Pós-condições
+- O sistema exibe as informações solicitadas ou informa que o livro não foi encontrado.
+- A consulta é registrada no histórico de buscas do usuário.
+
+## Extensões e Melhorias Futuras
+- Permitir busca por código de barras ou ISBN.
+- Implementar filtros avançados (ex.: idioma, ano de publicação, tipo de mídia).
+- Adicionar sugestões de títulos relacionados à busca realizada.
+
 --- 
 
 # Realizar Empréstimo
