@@ -1,7 +1,7 @@
 Descrição dos casos de uso
 
 # Cadastro de Usuário
-  - Diagrama Sequencial
+  ## Diagrama Sequencial
 --- 
 
 # Buscar Livro
