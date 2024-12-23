@@ -226,7 +226,7 @@
   - O sistema registra o livro na base de dados.
  
   ## Diagrama Sequencial
-
+   ![Captura de tela 2024-12-23 105018](https://github.com/user-attachments/assets/a5f9a4df-f42e-4ef2-989f-f4f3a476ac80)
   ## Diagrama de classe 
 
   ## Organização em pacotes
