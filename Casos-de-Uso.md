@@ -69,7 +69,7 @@
 - Em qualquer momento antes da exibição dos resultados, o usuário pode cancelar a operação.
   - O sistema interrompe a busca e retorna à tela principal.
 
-## Exeções 
+## Exceções 
 -  Se ocorrer algum erro de comunicação com o servidor durante o cadastro, o sistema informa o usuário sobre o problema e permite tentar novamente mais tarde.
 
 ## Pré-Condições
