@@ -35,7 +35,7 @@
  ## Pós-condições
   - O usuário é registrado no sistema e poderá realizar login.
 
-  ## Diagrama Sequencial
+  ## Diagrama de sequência
 
   ## Diagrama de classe 
 
@@ -78,7 +78,7 @@
 ## Pós-condições
 - O sistema exibe as informações solicitadas ou informa que o livro não foi encontrado.
 
-## Diagrama Sequencial
+## Diagrama de sequência
 
 ## Diagrama de classe 
 
@@ -148,7 +148,7 @@
   - O sistema registra a operação de empréstimo.
 
 
-  ## Diagrama Sequencial
+  ## Diagrama de sequência
 
   ## Diagrama de classe 
 
@@ -216,7 +216,7 @@
   ## Pós-condições
   - O sistema registra o livro na base de dados.
  
-  ## Diagrama Sequencial
+  ## Diagrama de sequência
    ![Captura de tela 2024-12-23 105018](https://github.com/user-attachments/assets/a5f9a4df-f42e-4ef2-989f-f4f3a476ac80)
   ## Diagrama de classe 
    ![image](https://github.com/user-attachments/assets/6eadb40f-f9b5-428a-9f51-bbaba01bb9bb)
@@ -262,7 +262,7 @@
   ## Pós-condições
   - O sistema registra registra a devolução e se aplicável gera a multa para o usuário.
 
-  ## Diagrama Sequencial
+  ## Diagrama de sequência
 
   ## Diagrama de classe 
 
