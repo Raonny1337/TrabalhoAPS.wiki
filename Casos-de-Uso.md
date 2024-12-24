@@ -79,9 +79,9 @@
 - O sistema exibe as informações solicitadas ou informa que o livro não foi encontrado.
 
 ## Diagrama de sequência
-
+![Captura de tela 2024-12-24 112331](https://github.com/user-attachments/assets/97391421-98d3-41b9-bf94-014f6db17d35)
 ## Diagrama de classe 
-
+![image](https://github.com/user-attachments/assets/1eb822d1-0daf-4e76-9c72-1e4b99a52f82)
 ## Organização em pacotes
 
 ## Arquitetura da aplicação
