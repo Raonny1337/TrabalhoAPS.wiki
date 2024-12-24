@@ -219,7 +219,7 @@
   ## Diagrama Sequencial
    ![Captura de tela 2024-12-23 105018](https://github.com/user-attachments/assets/a5f9a4df-f42e-4ef2-989f-f4f3a476ac80)
   ## Diagrama de classe 
-
+   ![image](https://github.com/user-attachments/assets/6eadb40f-f9b5-428a-9f51-bbaba01bb9bb)
   ## Organização em pacotes
 
   ## Arquitetura da aplicação
