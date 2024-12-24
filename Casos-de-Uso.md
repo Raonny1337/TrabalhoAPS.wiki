@@ -8,19 +8,14 @@
 
   1. O usuário informa os dados necessários para o cadastro:
    - Nome completo;
-   - CPF;
-   - Data de nascimento;
-   - Endereço completo;
-   - Telefone de contato;
    - E-mail;
    - Nome de usuário (login);
    - Senha.
 
   2. O sistema valida os dados fornecidos.
-  3. O sistema verifica se o CPF ou o e-mail já estão cadastrados.
+  3. O sistema verifica se o e-mail já estão cadastrados.
   4. O sistema cria o registro do usuário na base de dados da biblioteca.
   5. O sistema confirma o cadastro com uma mensagem de sucesso.
-  6. O sistema envia um e-mail de boas-vindas ao usuário, informando os detalhes do cadastro.
 
   ## **Fluxo de Eventos Secundários**
 
@@ -59,11 +54,9 @@
 3. O sistema exibe ao usuário uma lista de resultados com os seguintes dados:
  - Título;
  - Autor(es);
- - Gênero
-  - Editora
-  - Ano de publicação
-  - Número de exemplares disponíveis
-   - Status de disponibilidade (disponível ou indisponível).
+ - Descrição
+ - Número de exemplares disponíveis
+ - Status de disponibilidade (disponível ou indisponível).
 4. Caso o livro esteja disponível, o sistema permitirá que o usuário inicie o processo de solicitação de empréstimo.
 
 ## Fluxos Secundários
@@ -176,9 +169,7 @@
      - Fornece os dados do livro, como:
        - **Título**
        - **Autor(es)**
-       - **Gênero**
-       - **Editora**
-       - **Ano de publicação**
+       - **Descrição**
        - **Código ISBN**
        - **Número de exemplares disponíveis**
 
