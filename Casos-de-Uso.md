@@ -8,8 +8,8 @@
 
   1. O usuário informa os dados necessários para o cadastro:
    - Nome completo;
+   - Matricula;
    - E-mail;
-   - Nome de usuário (login);
    - Senha.
 
   2. O sistema valida os dados fornecidos.
@@ -95,7 +95,7 @@
   ## Fluxo de Eventos Principal
 
   1. **O usuário solicita o empréstimo de um livros:**
-   - Fornece seu identificador (número de matrícula ou CPF).
+   - Fornece seu identificador (matricula ou email).
    - Informa os títulos ou códigos dos livros desejados.
 
   2. **O sistema verifica se o usuário está apto para realizar empréstimos:**
