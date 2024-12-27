@@ -214,7 +214,7 @@
   ## Diagrama de sequência
    ![Captura de tela 2024-12-23 105018](https://github.com/user-attachments/assets/a5f9a4df-f42e-4ef2-989f-f4f3a476ac80)
   ## Diagrama de classe 
-   ![image](https://github.com/user-attachments/assets/8d7f52a3-8e70-4f8e-9dbf-d7b7ea5c6bff)
+   ![image](https://github.com/user-attachments/assets/12736263-5e68-46cb-bb5f-f8b4cdcda7e5)
 
   ## Arquitetura da aplicação
 --- 
