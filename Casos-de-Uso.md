@@ -39,8 +39,6 @@
 
   ## Diagrama de classe 
 
-  ## Organização em pacotes
-
   ## Arquitetura da aplicação
 
 # Caso de Uso: Buscar Livro
@@ -82,7 +80,6 @@
 ![Captura de tela 2024-12-24 112331](https://github.com/user-attachments/assets/97391421-98d3-41b9-bf94-014f6db17d35)
 ## Diagrama de classe 
 ![image](https://github.com/user-attachments/assets/1eb822d1-0daf-4e76-9c72-1e4b99a52f82)
-## Organização em pacotes
 
 ## Arquitetura da aplicação
  
@@ -152,8 +149,6 @@
 
   ## Diagrama de classe 
 
-  ## Organização em pacotes
-
   ## Arquitetura da aplicação
 
 --- 
@@ -219,8 +214,7 @@
   ## Diagrama de sequência
    ![Captura de tela 2024-12-23 105018](https://github.com/user-attachments/assets/a5f9a4df-f42e-4ef2-989f-f4f3a476ac80)
   ## Diagrama de classe 
-   ![image](https://github.com/user-attachments/assets/6eadb40f-f9b5-428a-9f51-bbaba01bb9bb)
-  ## Organização em pacotes
+   ![image](https://github.com/user-attachments/assets/8d7f52a3-8e70-4f8e-9dbf-d7b7ea5c6bff)
 
   ## Arquitetura da aplicação
 --- 
@@ -265,8 +259,6 @@
   ## Diagrama de sequência
 
   ## Diagrama de classe 
-
-  ## Organização em pacotes
 
   ## Arquitetura da aplicação
 ---
