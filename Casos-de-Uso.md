@@ -9,6 +9,7 @@
   1. O usuário informa os dados necessários para o cadastro:
    - Nome completo;
    - Matricula;
+   - CPF;
    - E-mail;
    - Senha.
 
