@@ -218,6 +218,8 @@
    ![image](https://github.com/user-attachments/assets/63855f80-cf6b-49be-9487-eeb151334702)
 
   ## Arquitetura da aplicação
+   ![arquitetura(1)](https://github.com/user-attachments/assets/a3b3e98b-2208-4521-b7d5-2520110a7667)
+
 --- 
 
 # Registrar Devolução
