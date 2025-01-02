@@ -80,7 +80,7 @@
 ## Diagrama de sequência
 ![Captura de tela 2024-12-24 112331](https://github.com/user-attachments/assets/97391421-98d3-41b9-bf94-014f6db17d35)
 ## Diagrama de classe 
-![Captura de tela 2024-12-27 161821](https://github.com/user-attachments/assets/2c467966-bc3b-410c-8438-240840d19ff6)
+![Captura de tela 2025-01-01 223136](https://github.com/user-attachments/assets/e90f1633-a9a1-4e24-a69a-527749b2682b)
 
 ## Arquitetura da aplicação
  
