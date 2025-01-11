@@ -92,9 +92,8 @@
 
   ## Fluxo de Eventos Principal
 
-  1. **O usuário solicita o empréstimo um livros:**
-   - Fornece seu identificador (matricula ou email).
-   - Informa o códigos dos livro desejado.
+  1. **O usuário solicita o empréstimo de um livro:**
+   - Informa o código do livro desejado.
 
   2. **O sistema verifica se o usuário está apto para realizar empréstimos:**
 
