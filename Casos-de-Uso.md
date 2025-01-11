@@ -92,16 +92,16 @@
 
   ## Fluxo de Eventos Principal
 
-  1. **O usuário solicita o empréstimo de um livros:**
+  1. **O usuário solicita o empréstimo um livros:**
    - Fornece seu identificador (matricula ou email).
-   - Informa os títulos ou códigos dos livros desejados.
+   - Informa o códigos dos livro desejado.
 
   2. **O sistema verifica se o usuário está apto para realizar empréstimos:**
 
-  3. **O sistema verifica se os livros solicitados estão disponíveis para empréstimo.**
+  3. **O sistema verifica se o livro solicitados está disponíveis para empréstimo.**
 
   4. **O sistema registra a solicitação de empréstimo:**
-   - Associa o usuário aos livros emprestados.
+   - Associa o usuário ao livro emprestado.
    - Define a data de devolução de 7 dias.
    - Define o status para **"Aguardando Confirmação"**.
   
@@ -111,7 +111,7 @@
 
   7. **O sistema emite um comprovante de empréstimo para o usuário contendo:**
    - Identificador do usuário.
-   - Dados dos livros emprestados (títulos e códigos).
+   - Dados do livro emprestado (título e código).
    - Data de empréstimo e data de devolução prevista.
 
 
