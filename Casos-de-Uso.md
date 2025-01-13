@@ -40,7 +40,6 @@
 
   ## Diagrama de classe 
 
-  ## Arquitetura da aplicação
 
 # Caso de Uso: Buscar Livro
 **Ator Principal:** Usuário            
@@ -82,7 +81,6 @@
 ## Diagrama de classe 
 ![Captura de tela 2025-01-01 223136](https://github.com/user-attachments/assets/e90f1633-a9a1-4e24-a69a-527749b2682b)
 
-## Arquitetura da aplicação
  
 # Realizar Empréstimo
 
@@ -149,7 +147,6 @@
 
   ## Diagrama de classe 
 
-  ## Arquitetura da aplicação
 
 --- 
 
@@ -216,9 +213,6 @@
   ## Diagrama de classe 
    ![image](https://github.com/user-attachments/assets/63855f80-cf6b-49be-9487-eeb151334702)
 
-  ## Arquitetura da aplicação
-   ![arquitetura(1)](https://github.com/user-attachments/assets/a3b3e98b-2208-4521-b7d5-2520110a7667)
-
 --- 
 
 # Registrar Devolução
@@ -263,4 +257,7 @@
   ## Diagrama de classe 
 
   ## Arquitetura da aplicação
+![Arquitetura](https://github.com/user-attachments/assets/900ceebb-b76b-430c-8676-33e8ac5e40c4)
+
+
 ---
