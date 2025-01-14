@@ -218,43 +218,31 @@
 # Registrar Devolução
 
 ## Fluxo de Eventos Principal 
-1. O bibliotecário informa os dados necessários para a devolução do livro: 
- - Código do livro; 
- - Identificação do usuário (por exemplo, matrícula ou CPF); 
- - Data de devolução. 
- 2. O sistema recupera os dados associado ao empréstimo. 
- 3. O sistema verifica se o prazo de devolução foi respeitado: 
-   - Se o prazo foi respeitado, continua para o próximo passo.
-   - Caso contrário, cria-se para o usuário uma multa associada ao empréstimo. 
- 4. O sistema atualiza o status do empréstimo para "Devolvido" e registra a data de devolução.
- 
-   ## Fluxo de Eventos Secundários 
-  - **No passo 1:** 
-  - Se o empréstimo informado não existir no sistema: 
-     - O sistema exibe uma mensagem de erro informando que o empréstimo não foi encontrado. 
-     - Retorna ao passo 1 do fluxo principal para que o bibliotecário informe os dados corretos. 
-   - **No passo 3:** 
-     Se a devolução ocorrer após o prazo estipulado: 
-     - O sistema calcula a multa com base nos dias de atraso. 
-     - Informa o valor da multa ao bibliotecário e ao usuário. 
-     - O sistema registra a multa no cadastro do usuário. 
-    - **Em qualquer momento:**
-     o bibliotecário pode cancelar a operação. 
-     
+1. Leitor fornece livro e username ao bibliotecário.: 
+2. Bibliotecário solicita devolução do livro ao sistema. 
+3. Sistema recupera o empréstimo associado ao leitor e exibe na tela.
+4. Bibliotecário confirma o respectivo empréstimo.
+5. Sistema verifica o prazo de entrega: 
+   - Se respeitado, o sistema atualiza o status do empréstimo para "Devolvido" e registra a data de devolução.
+   - Se não, o sistema calcula a multa e associa ao leitor.
+6. Sistema retorna notificação.
+  
   ## Exceções
 
   - **Erro de Comunicação com o Sistema:**  
-    Se houver falha no sistema no momento do registro, a operação é abortada e o bibliotecário é informado.
+    Se houver falha no sistema no momento do registro, a operação é abortada e o bibliotecário é informado
     
   ## Pré-Condições
   - O bibliotecário deve estar autenticado no sistema para efetuar a devolução.
 
   ## Pós-condições
-  - O sistema registra registra a devolução e se aplicável gera a multa para o usuário.
+  - O sistema registra registra a devolução e se aplicável gera a multa para o leitor.
 
   ## Diagrama de sequência
+![f870d8d7-e1d7-4f5d-9d27-2b19d9c79f36](https://github.com/user-attachments/assets/6f41134e-b173-43eb-b2c6-2232ca8c6e02)
 
   ## Diagrama de classe 
+![f54fda8b-7da8-439a-b577-2b0377548e6c](https://github.com/user-attachments/assets/f9e6c4d1-2c7c-404c-a38b-aadc8528546a)
 
   ## Arquitetura da aplicação
 ![Arquitetura](https://github.com/user-attachments/assets/900ceebb-b76b-430c-8676-33e8ac5e40c4)
